@@ -1,0 +1,38 @@
+@use "../../abstracts" as *;
+
+.header-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 447px;
+
+  &__title {
+    font-family: $font-header;
+    font-size: $gap-x3;
+    font-weight: 300;
+    color: $color-white;
+    letter-spacing: 8%;
+    margin: 0 0 47px;
+
+  }
+
+  &__btn {
+    max-width: 250px;
+    width: 100%;
+    height: 60px;
+    border: 2px solid $color-white;
+    background-color: rgba($color-white, 0.102);
+  }
+
+  &__btn-text {
+    color: $color-white;
+  }
+
+  &__actions {
+    max-width: 520px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+  }
+}

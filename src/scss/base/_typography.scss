@@ -1,1 +1,32 @@
 @use "../abstracts" as *;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-main;
+  font-size: $font-size;
+  font-weight: 400;
+
+}
+
+ul {
+  list-style-type: none;
+  text-decoration: none;
+  color: $color-white;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: calc($container-size + 2*$gap-lg);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 $gap-lg;
+
+}

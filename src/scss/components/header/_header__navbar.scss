@@ -1,1 +1,41 @@
 @use "../../abstracts" as *;
+
+.logo-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 38px 0 389px;
+
+  &__logo {
+    max-width: 163px;
+    width: 100%;
+    height: auto;
+
+  }
+}
+
+.navbar {
+  flex-grow: 1;
+  max-width: 274px;
+  width: 100%;
+
+
+
+  &__list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+  }
+
+  &__item {}
+
+  &__link {
+    font-family: $font-main;
+    font-size: 18px;
+    color: $color-white;
+  }
+}
