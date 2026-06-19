@@ -292,3 +292,97 @@ a{
           flex-direction:row;
   gap:10px;
 }
+
+.skills{
+  margin-bottom:9.5;
+  padding:10px;
+}
+.skills__grid{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  grid-auto-rows:350px;
+  gap:10px;
+  grid-template-areas:"html html css  markup" "web  qa   qa   coding" "adapt php seo  coding";
+}
+.skills__card{
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  display:-webkit-box;
+  display:-ms-flexbox;
+  display:flex;
+  -webkit-box-pack:center;
+      -ms-flex-pack:center;
+          justify-content:center;
+  -webkit-box-align:center;
+      -ms-flex-align:center;
+          align-items:center;
+  -webkit-box-sizing:border-box;
+          box-sizing:border-box;
+  color:#ffffff;
+  font-weight:700;
+  font-size:18px;
+}
+
+.skills{
+  display:-webkit-box;
+  display:-ms-flexbox;
+  display:flex;
+  -webkit-box-orient:vertical;
+  -webkit-box-direction:normal;
+      -ms-flex-direction:column;
+          flex-direction:column;
+}
+.skills__btn{
+  margin:20px auto 0;
+  max-width:350px;
+  width:100%;
+  height:60px;
+  border:2px solid rgb(45, 54, 81);
+  background-color:rgba(45, 54, 81, 0.8);
+}
+.skills__card--html{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-html@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-html@2x.png);
+  grid-area:html;
+}
+.skills__card--css{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-css@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-css@2x.png);
+  grid-area:css;
+}
+.skills__card--markup{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-markup@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-markup@2x.png);
+  grid-area:markup;
+}
+.skills__card--web-design{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-lamp-webdev@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-lamp-webdev@2x.png);
+  grid-area:web;
+}
+.skills__card--qa{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-qa@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-qa@2x.png);
+  grid-area:qa;
+}
+.skills__card--coding{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-codding@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-codding@2x.png);
+  grid-area:coding;
+}
+.skills__card--adaptability{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-adaptability@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-adaptability@2x.png);
+  grid-area:adapt;
+}
+.skills__card--php{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-php@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-php@2x.png);
+  grid-area:php;
+}
+.skills__card--seo{
+  background-image:-webkit-gradient(linear, left top, left bottom, from(rgba(45, 54, 81, 0.8)), to(rgba(45, 54, 81, 0.8))), url(../images/img-seo@2x.png);
+  background-image:linear-gradient(rgba(45, 54, 81, 0.8), rgba(45, 54, 81, 0.8)), url(../images/img-seo@2x.png);
+  grid-area:seo;
+}

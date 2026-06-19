@@ -1,1 +1,63 @@
 @use "../../abstracts" as *;
+
+.skills {
+  display: flex;
+  flex-direction: column;
+
+  &__btn {
+    margin: 20px auto 0;
+    max-width: 350px;
+    width: 100%;
+    height: 60px;
+    border: 2px solid $color-primary;
+    background-color: rgba($color-primary, 0.8);
+  }
+
+  &__card--html {
+    background-image:
+      linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-html@2x.png);
+    grid-area: html;
+  }
+
+  &__card--css {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-css@2x.png);
+    grid-area: css;
+  }
+
+  &__card--markup {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-markup@2x.png);
+    grid-area: markup;
+  }
+
+  &__card--web-design {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-lamp-webdev@2x.png);
+    grid-area: web;
+  }
+
+  &__card--qa {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-qa@2x.png);
+    grid-area: qa;
+  }
+
+  &__card--coding {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-codding@2x.png);
+    grid-area: coding;
+  }
+
+  &__card--adaptability {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-adaptability@2x.png);
+    grid-area: adapt;
+  }
+
+  &__card--php {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-php@2x.png);
+    grid-area: php;
+  }
+
+  &__card--seo {
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-seo@2x.png);
+    grid-area: seo;
+  }
+
+}
