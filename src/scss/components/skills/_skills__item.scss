@@ -11,6 +11,18 @@
     height: 60px;
     border: 2px solid $color-primary;
     background-color: rgba($color-primary, 0.8);
+    color: $color-white;
+    font-family: $font-main;
+    font-size: 18px;
+    letter-spacing: 0.1em;
+    transition: all 0.3s ease;
+  }
+
+  &__btn:hover,
+  &__btn:focus,
+  &__btn:active {
+    cursor: pointer;
+    background-color: $color-accent;
   }
 
   &__card--html {

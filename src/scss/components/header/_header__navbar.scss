@@ -31,11 +31,18 @@
 
   }
 
-  &__item {}
+
 
   &__link {
     font-family: $font-main;
     font-size: 18px;
     color: $color-white;
+    transition: all 0.3s ease;
+  }
+
+  &__link:hover,
+  &__link:focus,
+  &__link:active {
+    color: $color-accent;
   }
 }

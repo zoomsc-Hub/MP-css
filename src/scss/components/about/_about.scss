@@ -1,1 +1,62 @@
 @use "../../abstracts" as *;
+
+.about {
+  background-color: $color-gray-light;
+
+  &__container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 99px $gap-lg 62px;
+    gap: 20px;
+  }
+
+  &__content {
+    max-width: 936px;
+    width: 100%;
+    padding-right: 50px;
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 1px;
+      height: 200px;
+      background-color: $color-line;
+    }
+  }
+
+  &__title {
+    font-family: $font-header;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 48px;
+    letter-spacing: 0.1em;
+    color: $color-primary;
+    margin: 0 0 50px;
+  }
+
+  &__text {
+    font-family: $font-main;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0.05em;
+    color: $color-gray;
+
+    &:not(:last-child) {
+      margin-bottom: 15px;
+    }
+  }
+
+  &__image {
+    max-width: 271px;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
