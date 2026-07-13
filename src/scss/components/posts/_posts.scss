@@ -3,6 +3,18 @@
 .posts {
   padding-top: 169px;
 
+  @include lg {
+    padding-top: 77px;
+  }
+
+  @include md {
+    padding-top: 59px;
+  }
+
+  @include sm {
+    padding-top: 57px;
+  }
+
 
   &__title {
     text-align: left;

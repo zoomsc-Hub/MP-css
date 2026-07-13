@@ -4,7 +4,23 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding-top: 367px;
   padding-bottom: 447px;
+
+  @include lg {
+    padding-top: 234px;
+    padding-bottom: 311px;
+  }
+
+  @include md {
+    padding-top: 147px;
+    padding-bottom: 226px;
+  }
+
+  @include sm {
+    padding-top: 339px;
+    padding-bottom: 418px;
+  }
 
   &__title {
     font-family: $font-header;
@@ -13,7 +29,15 @@
     color: $color-white;
     letter-spacing: 0.08em;
     margin: 0 0 47px;
+    text-align: center;
 
+    @include lg {
+      font-size: $gap-x2;
+    }
+
+    @include md {
+      font-size: $gap-lg;
+    }
   }
 
   &__btn {
@@ -23,14 +47,24 @@
     border: 2px solid $color-white;
     background-color: rgba($color-white, 0.102);
     transition: all 0.3s ease;
+
+    @include lg {
+      max-width: 200px;
+      width: 100%;
+      height: 50px;
+    }
+
+    @include md {
+      max-width: 170px;
+      width: 100%;
+      height: 40px;
+    }
   }
 
   &__btn:hover {
     cursor: pointer;
     background-color: $color-accent;
   }
-
-
 
   &__btn-text {
     color: $color-white;
@@ -39,6 +73,7 @@
   &__actions {
     max-width: 520px;
     width: 100%;
+    justify-content: center;
     display: flex;
     flex-direction: row;
     gap: 10px;

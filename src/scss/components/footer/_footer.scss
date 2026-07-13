@@ -1,12 +1,8 @@
 @use "../../abstracts" as *;
 
 .footer {
-  /* Замени цвет фона на свою переменную, если она есть (например, $color-footer-bg) */
   background-color: #2b3044;
   height: 250px;
-  /* Жесткая высота по макету */
-
-  /* Центрируем содержимое по вертикали и горизонтали */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -15,32 +11,24 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* Центрируем линию и текст относительно друг друга */
     text-align: center;
 
-    /* Создаем белую линию */
     &::before {
       content: "";
       display: block;
       width: 70px;
-      /* Примерная ширина линии из макета. Можешь подогнать точнее */
       height: 1px;
-      /* Толщина линии 1px (из настроек Stroke) */
       background-color: #ffffff;
       margin-bottom: 25px;
-      /* Отступ от линии до верхнего текста */
     }
   }
 
   &__text-top {
     font-family: 'Roboto', sans-serif;
-    /* Или твоя переменная шрифта */
     font-size: 16px;
     line-height: 20px;
     letter-spacing: 0.2em;
-    /* Буквы сильно раздвинуты */
     color: rgba(255, 255, 255, 0.4);
-    /* Полупрозрачный белый цвет */
     text-transform: uppercase;
   }
 
@@ -53,6 +41,5 @@
     color: #ffffff;
     text-transform: uppercase;
     margin: 0;
-    /* Сбрасываем стандартный margin у тега <p> */
   }
 }

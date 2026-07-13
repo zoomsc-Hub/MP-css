@@ -29,4 +29,24 @@ a {
   margin: 0 auto;
   padding: 0 $gap-lg;
 
+  @include lg {
+    max-width: $lg;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2*$gap-sm;
+  }
+
+  @include md {
+    max-width: $md;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2*$gap-sm+2px;
+  }
+
+  @include sm {
+    max-width: $sm;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2*$gap-sm+2px;
+  }
 }

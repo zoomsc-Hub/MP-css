@@ -15,7 +15,45 @@
       "html html css  markup"
       "web  qa   qa   coding"
       "adapt php seo  coding";
+
+    @include lg {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-areas:
+        "html html css "
+        "markup web  web"
+        "qa qa coding"
+        "adapt php coding"
+        "adapt seo seo";
+    }
+
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-areas:
+        "html css"
+        "markup css"
+        "web web "
+        "qa coding"
+        "qa adapt"
+        "php seo";
+    }
+
+
+    @include sm {
+      grid-template-columns: repeat(1, 1fr);
+      grid-template-areas:
+        "html"
+        "css"
+        "markup"
+        "web"
+        "qa"
+        "adapt"
+        "php"
+        "seo"
+        "coding";
+    }
   }
+
+
 
   &__card {
     background-size: cover;

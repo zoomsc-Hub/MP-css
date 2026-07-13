@@ -1,16 +1,7 @@
 @use "../../abstracts" as *;
 @use "sass:color";
 
-.posts {
-  &__grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-    grid-template-areas:
-      "post1 post1 post2 post3"
-      "post4 post5 post6 post6";
-  }
-}
+
 
 .article {
   background-color: $color-gray-light2;
@@ -82,4 +73,45 @@
     object-fit: cover;
     display: block;
   }
+}
+
+.posts {
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    grid-template-areas:
+      "post1 post1 post2 post3"
+      "post4 post5 post6 post6";
+
+    @include lg {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-areas:
+        "post1 post1 post2"
+        "post3 post4 post4"
+        "post5 post5 post6";
+    }
+
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-areas:
+        "post1 post2"
+        "post3 post4"
+        "post5 post6";
+    }
+
+    @include sm {
+      grid-template-columns: repeat(1, 1fr);
+      grid-template-areas:
+        "post1"
+        "post2"
+        "post3"
+        "post4"
+        "post5"
+        "post6";
+    }
+  }
+
+
 }
