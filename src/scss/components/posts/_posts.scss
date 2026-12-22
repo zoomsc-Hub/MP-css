@@ -1,45 +1,70 @@
 @use "../../abstracts" as *;
 
 .posts {
-  padding-top: 169px;
+  padding-top: 100px;
 
   @include lg {
-    padding-top: 77px;
+    padding-top: 80px;
   }
 
   @include md {
-    padding-top: 59px;
+    padding-top: 60px;
   }
-
-  @include sm {
-    padding-top: 57px;
-  }
-
 
   &__title {
-    text-align: left;
+    margin-top: 0;
+    margin-bottom: 50px;
     color: $color-primary;
-    margin-bottom: 40px;
-    font-size: 32px;
-  }
+    font-family: $font-header;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+    text-align: left;
 
+    @include lg {
+      margin-bottom: 40px;
+      font-size: 32px;
+    }
+
+    @include md {
+      margin-bottom: 30px;
+      font-size: 24px;
+    }
+
+    @include sm {
+      text-align: center;
+    }
+  }
 
   &__btn {
     display: block;
-    margin: 20px auto 101px;
     width: 350px;
     height: 60px;
+    margin: $gap auto 100px;
+    padding: 0 $gap;
+    border: 2px solid $color-primary;
     background-color: rgba($color-primary, 0.8);
     color: $color-white;
-    border: 2px solid $color-primary;
-    cursor: pointer;
     font-family: $font-main;
     font-size: 18px;
     letter-spacing: 0.1em;
-
+    cursor: pointer;
     transition: background-color 0.3s ease;
 
-    &:hover {
+    @include lg {
+      margin-bottom: 80px;
+    }
+
+    @include md {
+      margin-bottom: 60px;
+    }
+
+    @include sm {
+      width: 100%;
+    }
+
+    &:hover,
+    &:focus {
       background-color: $color-accent;
     }
   }

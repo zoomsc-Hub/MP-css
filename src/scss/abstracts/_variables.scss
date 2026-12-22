@@ -16,3 +16,7 @@ $gap-x2: $gap * 2; // 40px
 $gap-x3: $gap * 3; // 60px
 $gap-x4: $gap * 4; // 80px
 $gap-x5: $gap * 5; // 100px
+
+// Висота навбару у шапці: padding 38px * 2 + логотип 33px (десктоп) / бургер 48px (<= md)
+$header-nav-height: 109px;
+$header-nav-height-md: 124px;

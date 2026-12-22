@@ -3,23 +3,13 @@
 .header-hero {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
-  padding-top: 367px;
-  padding-bottom: 447px;
-
-  @include lg {
-    padding-top: 234px;
-    padding-bottom: 311px;
-  }
+  flex: 1 0 auto;
+  padding: 40px 0 calc(#{$header-nav-height} + 40px);
 
   @include md {
-    padding-top: 147px;
-    padding-bottom: 226px;
-  }
-
-  @include sm {
-    padding-top: 339px;
-    padding-bottom: 418px;
+    padding-bottom: calc(#{$header-nav-height-md} + 40px);
   }
 
   &__title {
@@ -33,10 +23,12 @@
 
     @include lg {
       font-size: $gap-x2;
+      margin-bottom: 38px;
     }
 
     @include md {
       font-size: $gap-lg;
+      margin-bottom: 28px;
     }
   }
 
@@ -44,26 +36,31 @@
     max-width: 250px;
     width: 100%;
     height: 60px;
+    padding: 0 $gap;
     border: 2px solid $color-white;
-    background-color: rgba($color-white, 0.102);
-    transition: all 0.3s ease;
+    background-color: rgba($color-white, 0.1);
+    color: $color-white;
+    font-family: $font-main;
+    font-size: 18px;
+    letter-spacing: 0.1em;
+    transition: background-color 0.3s ease;
 
     @include lg {
       max-width: 200px;
-      width: 100%;
       height: 50px;
+      font-size: 16px;
     }
 
     @include md {
       max-width: 170px;
-      width: 100%;
       height: 40px;
     }
-  }
 
-  &__btn:hover {
-    cursor: pointer;
-    background-color: $color-accent;
+    &:hover,
+    &:focus {
+      cursor: pointer;
+      background-color: $color-accent;
+    }
   }
 
   &__btn-text {
@@ -73,9 +70,9 @@
   &__actions {
     max-width: 520px;
     width: 100%;
-    justify-content: center;
     display: flex;
     flex-direction: row;
-    gap: 10px;
+    justify-content: center;
+    gap: $gap;
   }
 }

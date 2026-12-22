@@ -9,7 +9,7 @@
   <link href="assets/images/favicon.png" rel="shortcut icon" type="image/png">
   <link href="https://fonts.gstatic.com" rel="preconnect">
   <link
-    href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;300;400;700&family=Roboto:wght@100;300;400;500;700;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;300;400;700&amp;family=Roboto:wght@100;300;400;500;700;900&amp;display=swap"
     rel="stylesheet">
   <link href="assets/vendors/@fortawesome/fontawesome-free/css/all.min.css"
     rel="stylesheet">
@@ -28,11 +28,11 @@
           <ul class="navbar__list">
             <li class="navbar__item"><a class="navbar__link" href="#">Home</a></li>
             <li class="navbar__item"><a class="navbar__link" href="#">About</a></li>
-            <li class="navbar__item"><a class="navbar__link" href="#">Contact</a></li>
+            <li class="navbar__item"><a class="navbar__link" href="#">Contacts</a></li>
           </ul>
         </nav>
-        <button type="button" class="logo-nav__btn">
-          <i class="fas fa-bars logo-nav__burger"></i>
+        <button type="button" class="logo-nav__btn" aria-label="Toggle navigation menu">
+          <i class="fas fa-bars logo-nav__burger" aria-hidden="true"></i>
         </button>
       </div>
       <div class="header-hero">
@@ -52,6 +52,7 @@
 
   <main>
     <section class="skills">
+      <h2 class="visually-hidden">Developer skills</h2>
 
       <div class="skills__grid">
         <div class="skills__card skills__card--html">HTML</div>
@@ -99,11 +100,15 @@
     </section>
 
     <section class="subscribe">
+      <h2 class="visually-hidden">Subscribe to updates</h2>
       <div class="container">
         <form class="subscribe__form" action="#">
-          <input type="text" class="subscribe__input" placeholder="Your name...">
-          <input type="email" class="subscribe__input" placeholder="Your email...">
-          <button type="submit" class="subscribe__input subscribe__btn">Subscribe</button>
+          <input type="text" name="name" class="subscribe__input"
+            placeholder="Your name..." aria-label="Your name">
+          <input type="email" name="email" class="subscribe__input"
+            placeholder="Your email..." aria-label="Your email">
+          <button type="submit"
+            class="subscribe__input subscribe__btn">Subscribe</button>
         </form>
       </div>
     </section>
@@ -197,6 +202,28 @@
 
   <footer class="footer">
     <div class="container footer__container">
+      <ul class="footer__social">
+        <li class="footer__social-item">
+          <a class="footer__social-link" href="#" aria-label="Facebook"><i
+              class="fab fa-facebook-square" aria-hidden="true"></i></a>
+        </li>
+        <li class="footer__social-item">
+          <a class="footer__social-link" href="#" aria-label="Google Plus"><i
+              class="fab fa-google-plus-square" aria-hidden="true"></i></a>
+        </li>
+        <li class="footer__social-item">
+          <a class="footer__social-link" href="#" aria-label="Twitter"><i
+              class="fab fa-twitter-square" aria-hidden="true"></i></a>
+        </li>
+        <li class="footer__social-item">
+          <a class="footer__social-link" href="#" aria-label="Pinterest"><i
+              class="fab fa-pinterest-square" aria-hidden="true"></i></a>
+        </li>
+        <li class="footer__social-item">
+          <a class="footer__social-link" href="#" aria-label="Flickr"><i
+              class="fab fa-flickr" aria-hidden="true"></i></a>
+        </li>
+      </ul>
       <div class="footer__text">
         <span class="footer__text-top">WE ARE REAL</span>
         <p class="footer__text-bottom">WEB-DEVELOPERS</p>

@@ -1,6 +1,10 @@
 @use "../../abstracts" as *;
 
 .header {
+  display: flex;
+  flex-direction: column;
+  // Hero-екран має займати рівно 1 екран (макет: 1920x1080)
+  min-height: 100vh;
   background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
     url(../../../../assets/images/img-header@2x.png);
   background-position: center;

@@ -1,16 +1,21 @@
 @use "../../abstracts" as *;
-@use "sass:math";
-
 
 .skills {
-  margin-bottom: math.div(95, 10);
-  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: $gap-sm $gap-sm $gap-x2;
+
+  @include sm {
+    padding: $gap;
+  }
 
   &__grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    grid-auto-rows: 350px;
-    gap: 10px;
+    // На десктопі 3 ряди + 2 gap (20px) + вертикальні padding (10px + 10px) = 100vh,
+    // але не менше фіксованого мінімуму 216.67px (при висоті вікна <= 690px)
+    grid-auto-rows: minmax(216.67px, calc(33.3333vh - 13.3333px));
+    gap: $gap-sm;
     grid-template-areas:
       "html html css  markup"
       "web  qa   qa   coding"
@@ -18,8 +23,9 @@
 
     @include lg {
       grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 350px;
       grid-template-areas:
-        "html html css "
+        "html html css"
         "markup web  web"
         "qa qa coding"
         "adapt php coding"
@@ -31,49 +37,53 @@
       grid-template-areas:
         "html css"
         "markup css"
-        "web web "
+        "web web"
         "qa coding"
         "qa adapt"
         "php seo";
     }
 
-
     @include sm {
-      grid-template-columns: repeat(1, 1fr);
+      grid-template-columns: 1fr;
+      gap: $gap;
       grid-template-areas:
         "html"
         "css"
         "markup"
         "web"
         "qa"
+        "coding"
         "adapt"
         "php"
-        "seo"
-        "coding";
+        "seo";
     }
   }
 
-
-
   &__card {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
-    box-sizing: border-box;
-    color: #ffffff;
+    padding: $gap;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: $color-white;
+    font-family: $font-main;
+    font-size: 20px;
     font-weight: 700;
-    font-size: 18px;
-    transition: all 0.5s ease;
-  }
+    letter-spacing: 0.1em;
+    text-align: center;
+    transition: color 0.5s ease, box-shadow 0.5s ease;
 
-  &__card:hover,
-  &__card:focus,
-  &__card:active {
-    cursor: pointer;
-    color: $color-accent;
-    transform: scale(1.02);
+    @include md {
+      font-size: 18px;
+    }
+
+    &:hover,
+    &:focus {
+      cursor: pointer;
+      color: $color-accent;
+      box-shadow: inset 0 0 0 500px rgba($color-primary, 0.75);
+    }
   }
 }

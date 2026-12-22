@@ -1,75 +1,82 @@
 @use "../../abstracts" as *;
 
 .skills {
-  display: flex;
-  flex-direction: column;
-
   &__btn {
-    margin: 20px auto 10px;
-    max-width: 350px;
-    width: 100%;
+    display: block;
+    width: 350px;
     height: 60px;
+    margin: $gap auto 0;
+    padding: 0 $gap;
     border: 2px solid $color-primary;
     background-color: rgba($color-primary, 0.8);
     color: $color-white;
     font-family: $font-main;
     font-size: 18px;
     letter-spacing: 0.1em;
-    transition: all 0.3s ease;
-  }
-
-  &__btn:hover,
-  &__btn:focus,
-  &__btn:active {
     cursor: pointer;
-    background-color: $color-accent;
+    transition: background-color 0.3s ease;
+
+    @include sm {
+      width: 100%;
+    }
+
+    &:hover,
+    &:focus {
+      background-color: $color-accent;
+    }
   }
 
   &__card--html {
-    background-image:
-      linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
       url(../../../../assets/images/img-html@2x.png);
     grid-area: html;
   }
 
   &__card--css {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-css@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-css@2x.png);
     grid-area: css;
   }
 
   &__card--markup {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-markup@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-markup@2x.png);
     grid-area: markup;
   }
 
   &__card--web-design {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-lamp-webdev@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-webdesign@2x.png);
     grid-area: web;
   }
 
   &__card--qa {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-qa@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-qa@2x.png);
     grid-area: qa;
   }
 
   &__card--coding {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-codding@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-codding@2x.png);
     grid-area: coding;
   }
 
   &__card--adaptability {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-adaptability@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-adaptability@2x.png);
     grid-area: adapt;
   }
 
   &__card--php {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-php@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-php@2x.png);
     grid-area: php;
   }
 
   &__card--seo {
-    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)), url(../../../../assets/images/img-seo@2x.png);
+    background-image: linear-gradient(rgba($color-primary, 0.8), rgba($color-primary, 0.8)),
+      url(../../../../assets/images/img-seo@2x.png);
     grid-area: seo;
   }
-
 }
